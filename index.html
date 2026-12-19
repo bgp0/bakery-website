@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Golden Crumb — Bakery</title>
+<meta name="description" content="Golden Crumb is a fictional neighbourhood bakery. Demo website with menu tabs and a pre-order basket calculator.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site-header">
+  <a class="logo" href="#top" aria-label="Golden Crumb home">
+    <span class="logo-mark" aria-hidden="true"></span>
+    <span>Golden&nbsp;Crumb</span>
+  </a>
+  <button class="nav-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Toggle navigation">
+    <span></span><span></span><span></span>
+  </button>
+  <nav id="main-nav" class="main-nav">
+    <a href="#menu">Menu</a>
+    <a href="#preorder">Pre-order</a>
+    <a href="#story">Our story</a>
+    <a href="#visit">Visit</a>
+    <span class="demo-label">Demo project</span>
+  </nav>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="hero-copy">
+      <p class="eyebrow">Baked at dawn · Since 1998</p>
+      <h1>Warm bread,<br>straight from<br>the stone oven.</h1>
+      <p class="lead">Sourdough loaves, flaky croissants and celebration cakes, made in small batches every morning with stone-milled flour and real butter.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#menu">See today's menu</a>
+        <a class="btn btn-ghost" href="#preorder">Pre-order for pickup</a>
+      </div>
+      <ul class="hero-facts">
+        <li><strong>6:30am</strong><span>first loaves out</span></li>
+        <li><strong>40+</strong><span>recipes in rotation</span></li>
+        <li><strong>100%</strong><span>natural levain</span></li>
+      </ul>
+    </div>
+    <div class="hero-art" aria-hidden="true">
+      <div class="sun"></div>
+      <div class="loaf">
+        <span class="score s1"></span><span class="score s2"></span><span class="score s3"></span>
+      </div>
+      <div class="croissant"><span></span><span></span><span></span><span></span><span></span></div>
+      <div class="wheat w1"></div><div class="wheat w2"></div>
+      <div class="shelf"></div>
+      <p class="hero-card">Today's special<br><strong>Cardamom morning bun</strong><span>while they last</span></p>
+    </div>
+  </section>
+
+  <section id="menu" class="section">
+    <div class="section-head">
+      <p class="eyebrow">The counter</p>
+      <h2>Today's menu</h2>
+      <p>Everything is baked in-house. Prices include a smile; day-old loaves are half price after 5pm.</p>
+    </div>
+    <div class="tabs" role="tablist" aria-label="Menu categories">
+      <button role="tab" id="tab-breads" aria-controls="panel-breads" aria-selected="true">Breads</button>
+      <button role="tab" id="tab-pastries" aria-controls="panel-pastries" aria-selected="false" tabindex="-1">Pastries</button>
+      <button role="tab" id="tab-cakes" aria-controls="panel-cakes" aria-selected="false" tabindex="-1">Cakes</button>
+    </div>
+    <div class="tab-panel" role="tabpanel" id="panel-breads" aria-labelledby="tab-breads">
+      <article class="item"><div><h3>Country sourdough</h3><p>48-hour levain, blistered crust, open crumb.</p></div><span class="price">$7.50</span></article>
+      <article class="item"><div><h3>Seeded multigrain</h3><p>Flax, sunflower and toasted sesame.</p></div><span class="price">$8.00</span></article>
+      <article class="item"><div><h3>Rosemary focaccia</h3><p>Olive oil, flaky salt, garden rosemary.</p></div><span class="price">$6.50</span></article>
+      <article class="item"><div><h3>Brioche loaf</h3><p>Rich, golden, made for weekend French toast.</p></div><span class="price">$9.00</span></article>
+    </div>
+    <div class="tab-panel" role="tabpanel" id="panel-pastries" aria-labelledby="tab-pastries" hidden>
+      <article class="item"><div><h3>Butter croissant</h3><p>27 layers, laminated over three days.</p></div><span class="price">$4.25</span></article>
+      <article class="item"><div><h3>Cardamom morning bun</h3><p>Our signature — spiced sugar, crisp edges.</p></div><span class="price">$4.75</span></article>
+      <article class="item"><div><h3>Almond twice-baked</h3><p>Frangipane filling, toasted flaked almonds.</p></div><span class="price">$5.50</span></article>
+      <article class="item"><div><h3>Seasonal fruit danish</h3><p>Vanilla custard and whatever the market brought.</p></div><span class="price">$5.25</span></article>
+    </div>
+    <div class="tab-panel" role="tabpanel" id="panel-cakes" aria-labelledby="tab-cakes" hidden>
+      <article class="item"><div><h3>Lemon olive oil cake</h3><p>Bright, moist, with a crackly sugar top.</p></div><span class="price">$6.00</span></article>
+      <article class="item"><div><h3>Dark chocolate torte</h3><p>Flourless, dense, a pinch of sea salt.</p></div><span class="price">$6.50</span></article>
+      <article class="item"><div><h3>Carrot &amp; walnut layer cake</h3><p>Brown-butter cream cheese frosting.</p></div><span class="price">$6.75</span></article>
+      <article class="item"><div><h3>Celebration cake (to order)</h3><p>48 hours' notice; serves 10–12.</p></div><span class="price">$48.00</span></article>
+    </div>
+  </section>
+
+  <section id="preorder" class="section section-alt">
+    <div class="section-head">
+      <p class="eyebrow">Skip the queue</p>
+      <h2>Build a pre-order</h2>
+      <p>Add items to your basket and see the total update live. We will have it boxed and ready at the counter.</p>
+    </div>
+    <div class="basket-wrap">
+      <div class="basket-items" id="basket-items"></div>
+      <aside class="basket-summary" aria-live="polite">
+        <h3>Your basket</h3>
+        <ul id="basket-lines"><li class="empty">Nothing yet — add something delicious.</li></ul>
+        <p class="basket-total">Total <strong id="basket-total">$0.00</strong></p>
+        <p class="basket-note" id="basket-note">Pickup from 7am tomorrow.</p>
+        <button class="btn btn-primary" id="basket-clear" type="button">Clear basket</button>
+      </aside>
+    </div>
+  </section>
+
+  <section id="story" class="section">
+    <div class="section-head">
+      <p class="eyebrow">Our story</p>
+      <h2>Three generations, one oven</h2>
+      <p>Golden Crumb began as a market stall in 1998. We still mill heritage grain, ferment slowly, and give yesterday's bread to the neighbourhood pantry — never the bin.</p>
+    </div>
+    <div class="cards">
+      <article class="card"><span class="card-icon" aria-hidden="true">◐</span><h3>Slow fermentation</h3><p>Every loaf rests at least 18 hours for flavour and a crust that sings.</p></article>
+      <article class="card"><span class="card-icon" aria-hidden="true">✿</span><h3>Local grain</h3><p>Stone-milled flour from farms within 100 miles, bought at fair prices.</p></article>
+      <article class="card"><span class="card-icon" aria-hidden="true">♡</span><h3>Nothing wasted</h3><p>Day-old bread becomes crumbs, puddings and pantry donations.</p></article>
+    </div>
+  </section>
+
+  <section id="visit" class="section section-alt">
+    <div class="visit-grid">
+      <div>
+        <p class="eyebrow">Visit us</p>
+        <h2>Find the warm window</h2>
+        <p>14 Miller's Lane<br>Open Tue–Sun, 7am–6pm<br>Closed Mondays for oven rest.</p>
+        <p>hello@goldencrumb.example<br>(555) 014-2200</p>
+      </div>
+      <form id="contact-form" novalidate>
+        <label>Your name<input name="name" type="text" autocomplete="name" required></label>
+        <label>Email<input name="email" type="email" autocomplete="email" required></label>
+        <label>Message<textarea name="message" rows="4" required placeholder="A cake for Saturday, please…"></textarea></label>
+        <p class="form-error" id="form-error" role="alert" hidden></p>
+        <p class="form-success" id="form-success" hidden>Thanks! We will reply within one working day.</p>
+        <button class="btn btn-primary" type="submit">Send message</button>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p><strong>Golden Crumb</strong> — a fictional bakery. Demo project built with HTML, CSS and JavaScript.</p>
+  <p><span id="year"></span> · No real orders are taken on this page.</p>
+</footer>
+<script src="js/main.js"></script>
+</body>
+</html>
